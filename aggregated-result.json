@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-28T16:18:43Z",
+  "timestamp": "2026-11-29T19:55:03Z",
   "summary": {
     "total": 128,
-    "passed": 76,
-    "failed": 31,
+    "passed": 77,
+    "failed": 30,
     "skipped": 21,
-    "duration_seconds": 122
+    "duration_seconds": 93
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -554,8 +554,8 @@
     },
     {
       "name": "symlink",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "triple-backref",
