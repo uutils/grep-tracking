@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-30T06:32:22Z",
+  "timestamp": "2026-12-02T10:19:03Z",
   "summary": {
     "total": 128,
     "passed": 77,
     "failed": 30,
     "skipped": 21,
-    "duration_seconds": 142
+    "duration_seconds": 124
   },
   "environment": {
     "rust_grep_version": "0.2.0",
