@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-02T10:19:03Z",
+  "timestamp": "2026-12-04T20:58:38Z",
   "summary": {
     "total": 128,
-    "passed": 77,
-    "failed": 30,
+    "passed": 78,
+    "failed": 29,
     "skipped": 21,
-    "duration_seconds": 124
+    "duration_seconds": 125
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -519,8 +519,8 @@
     },
     {
       "name": "skip-read",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "spencer1",
