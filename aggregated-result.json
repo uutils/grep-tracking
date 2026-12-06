@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-06T02:29:04Z",
+  "timestamp": "2026-12-06T11:48:33Z",
   "summary": {
     "total": 128,
-    "passed": 78,
-    "failed": 29,
+    "passed": 81,
+    "failed": 26,
     "skipped": 21,
-    "duration_seconds": 150
+    "duration_seconds": 94
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -399,8 +399,8 @@
     },
     {
       "name": "pcre",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "pcre-abort",
@@ -449,8 +449,8 @@
     },
     {
       "name": "pcre-utf8",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "pcre-utf8-bug224",
@@ -649,8 +649,8 @@
     },
     {
       "name": "z-anchor-newline",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     }
   ]
 }
