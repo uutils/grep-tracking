@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-08T08:06:29Z",
+  "timestamp": "2026-12-09T03:32:44Z",
   "summary": {
     "total": 128,
     "passed": 81,
     "failed": 26,
     "skipped": 21,
-    "duration_seconds": 144
+    "duration_seconds": 130
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -390,7 +390,7 @@
     {
       "name": "null-byte",
       "status": "FAIL",
-      "error": "Test timed out after 30s"
+      "error": "Exit code: 1"
     },
     {
       "name": "options",
