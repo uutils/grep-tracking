@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-21T21:19:26Z",
+  "timestamp": "2026-12-26T01:33:06Z",
   "summary": {
     "total": 128,
-    "passed": 82,
-    "failed": 25,
+    "passed": 85,
+    "failed": 22,
     "skipped": 21,
-    "duration_seconds": 128
+    "duration_seconds": 116
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -479,8 +479,8 @@
     },
     {
       "name": "posix-bracket",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "prefix-of-multibyte",
@@ -524,13 +524,13 @@
     },
     {
       "name": "spencer1",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "spencer1-locale",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "stack-overflow",
