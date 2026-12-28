@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-28T08:54:06Z",
+  "timestamp": "2026-12-28T10:58:55Z",
   "summary": {
     "total": 128,
-    "passed": 86,
-    "failed": 21,
+    "passed": 90,
+    "failed": 17,
     "skipped": 21,
-    "duration_seconds": 145
+    "duration_seconds": 123
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -44,8 +44,8 @@
     },
     {
       "name": "backslash-s-and-repetition-operators",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "backslash-s-vs-invalid-multibyte",
@@ -154,8 +154,8 @@
     },
     {
       "name": "dfa-invalid-utf8",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "dfaexec-multibyte",
@@ -269,8 +269,8 @@
     },
     {
       "name": "hangul-syllable",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "hash-collision-perf",
@@ -379,8 +379,8 @@
     },
     {
       "name": "multibyte-white-space",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "multiple-begin-or-end-line",
