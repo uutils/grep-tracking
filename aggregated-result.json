@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-26T10:39:30Z",
+  "timestamp": "2026-12-28T08:54:06Z",
   "summary": {
     "total": 128,
-    "passed": 85,
-    "failed": 22,
+    "passed": 86,
+    "failed": 21,
     "skipped": 21,
-    "duration_seconds": 121
+    "duration_seconds": 145
   },
   "environment": {
     "rust_grep_version": "0.2.0",
@@ -294,8 +294,8 @@
     },
     {
       "name": "include-exclude",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "inconsistent-range",
